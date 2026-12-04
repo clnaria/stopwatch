@@ -18,6 +18,8 @@ from PySide6.QtWidgets import (
     QScrollArea, QToolButton, QTreeWidget, QTreeWidgetItem, QVBoxLayout, QWidget,
 )
 
+__version__ = "0.1.0"
+
 APP_NAME = "clna-stopwatch"
 CARD_MIN_WIDTH = 330
 CARD_GAP = 12
@@ -739,6 +741,7 @@ def main():
         os.environ.setdefault("QT_QPA_PLATFORM", "xcb;wayland")
     app = QApplication(sys.argv)
     app.setApplicationName(APP_NAME)
+    app.setApplicationVersion(__version__)
     app.setDesktopFileName(APP_NAME)  # lets the desktop match the window to its menu entry and icon
 
     if QLocale().language() == QLocale.Language.German:
