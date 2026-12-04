@@ -1,0 +1,18 @@
+# Project-local Python environments
+.venv/
+.venv-*/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Editor and desktop files
+.idea/
+.vscode/
+*.swp
+.directory

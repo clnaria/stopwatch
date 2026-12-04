@@ -1,0 +1,5 @@
+# Keep line endings right on every system: batch files need CRLF, shell scripts LF.
+* text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+*.png binary
